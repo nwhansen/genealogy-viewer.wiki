@@ -1,6 +1,6 @@
-Welcome to the WIKI for Genealogy View 
+# Welcome to the WIKI for Genealogy Viewer
 
-The applications purpose is to enable visualization of complex and possibly large family trees of a given population. 
+The applications purpose is to enable visualization of complex and possibly large family trees of a given population.
 
 h1. Quick Start
 
@@ -12,7 +12,9 @@ To get started
 3. When Prompted click Yes to configure highlight
 4. Select the Attribute(s) you want to be investigating and click the `>>` button to mark it as highlighted.
 
-Now you can filter individual and press the "Graph Individual" to generate a graph for their family tree. 
+Now you can filter individual and press the "Graph Individual" to generate a graph for their family tree.
+
+For a more detailed start guide please see [Basic Usage](BasicUsage)
 
 h1. Highlighting & Attributes
 
